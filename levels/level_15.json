@@ -1,0 +1,43 @@
+{
+  "width" : 9,
+  "height" : 9,
+  "start" : {
+    "x" : 0,
+    "y" : 0
+  },
+  "obstacles" : [ {
+    "x" : 1,
+    "y" : 1
+  }, {
+    "x" : 6,
+    "y" : 8
+  }, {
+    "x" : 2,
+    "y" : 5
+  }, {
+    "x" : 0,
+    "y" : 7
+  }, {
+    "x" : 0,
+    "y" : 8
+  }, {
+    "x" : 8,
+    "y" : 2
+  }, {
+    "x" : 5,
+    "y" : 0
+  }, {
+    "x" : 7,
+    "y" : 4
+  }, {
+    "x" : 5,
+    "y" : 3
+  }, {
+    "x" : 8,
+    "y" : 6
+  }, {
+    "x" : 1,
+    "y" : 0
+  } ],
+  "path" : [ "DOWN", "RIGHT", "DOWN", "RIGHT", "UP", "LEFT", "DOWN", "RIGHT", "UP", "RIGHT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "RIGHT", "DOWN", "LEFT", "UP", "RIGHT", "DOWN", "RIGHT", "DOWN", "LEFT", "UP", "LEFT", "DOWN" ]
+}
